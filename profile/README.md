@@ -14,7 +14,7 @@
   <a href="https://github.com/netweir/netweir/discussions">Discussions</a>
 </p>
 
-**The fastest web scraper. It looks like a real browser, and fixes itself when sites change.**
+**The fastest web scraper for Python. It looks like a real browser, and fixes itself when sites change.**
 
 Netweir is a web scraper you write in Python and run in Rust. Fetching, parsing, crawl scheduling and extraction all happen in Rust, off Python's GIL, so a spider that only says what it wants never touches Python per page. What you write is Python you already know: Scrapy's `::text` and `::attr()`, XPath, Beautiful Soup's `find_all`, spiders, pipelines and item loaders.
 
